@@ -277,16 +277,32 @@
         "browser/browser/search.ftl:opensearch-error-format-desc"
       ],
       "ja": [
+        "browser/browser/aboutNetError.ftl:browser-neterror-short-desc-client-socket-misconfiguration",
+        "browser/browser/aboutNetError.ftl:browser-neterror-short-desc-connection-failure",
+        "browser/browser/aboutNetError.ftl:browser-neterror-short-desc-file-not-found",
+        "browser/browser/aboutNetError.ftl:browser-neterror-short-desc-proxy-connect-failure",
+        "browser/browser/aboutNetError.ftl:browser-neterror-short-desc-proxy-resolve-failure",
+        "browser/browser/aboutNetError.ftl:browser-neterror-short-desc-redirect-loop",
         "browser/browser/browser.ftl:eme-notifications-drm-content-cdm-installing-message",
         "browser/browser/preferences/preferences.ftl:do-not-track-option-default-content-blocking-known.label",
         "browser/browser/preferences/preferences.ftl:pane-experimental-title",
-        "toolkit/toolkit/neterror/netError.ftl:fp-neterror-denied-port-access"
+        "browser/browser/tabbrowser.ftl:tabbrowser-confirm-repost-message",
+        "toolkit/toolkit/neterror/netError.ftl:fp-neterror-denied-port-access",
+        "toolkit/toolkit/neterror/netError.ftl:neterror-short-desc-network-protocol-error"
       ],
       "ja-JP-mac": [
+        "browser/browser/aboutNetError.ftl:browser-neterror-short-desc-client-socket-misconfiguration",
+        "browser/browser/aboutNetError.ftl:browser-neterror-short-desc-connection-failure",
+        "browser/browser/aboutNetError.ftl:browser-neterror-short-desc-file-not-found",
+        "browser/browser/aboutNetError.ftl:browser-neterror-short-desc-proxy-connect-failure",
+        "browser/browser/aboutNetError.ftl:browser-neterror-short-desc-proxy-resolve-failure",
+        "browser/browser/aboutNetError.ftl:browser-neterror-short-desc-redirect-loop",
         "browser/browser/browser.ftl:eme-notifications-drm-content-cdm-installing-message",
         "browser/browser/preferences/preferences.ftl:do-not-track-option-default-content-blocking-known.label",
         "browser/browser/preferences/preferences.ftl:pane-experimental-title",
-        "toolkit/toolkit/neterror/netError.ftl:fp-neterror-denied-port-access"
+        "browser/browser/tabbrowser.ftl:tabbrowser-confirm-repost-message",
+        "toolkit/toolkit/neterror/netError.ftl:fp-neterror-denied-port-access",
+        "toolkit/toolkit/neterror/netError.ftl:neterror-short-desc-network-protocol-error"
       ],
       "lij": [
         "browser/browser/browser.ftl:eme-notifications-drm-content-cdm-installing-message"
