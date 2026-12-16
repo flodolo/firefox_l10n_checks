@@ -85,6 +85,7 @@
       ]
     },
     "strings": [
+      "browser/browser/aiWindow.ftl:smartwindow-tasks-form-pages.placeholder",
       "browser/chrome/overrides/appstrings.properties:externalProtocolUnknown",
       "devtools/client/debugger.properties:anonymousFunction",
       "devtools/client/netmonitor.properties:netmonitor.security.notAvailable",
@@ -275,6 +276,12 @@
   "xml": {
     "locales": {},
     "strings": [
+      "dom/dom/htmlparser.ftl:html-parser-error-bad-char-after-lt",
+      "dom/dom/htmlparser.ftl:html-parser-error-lt-gt",
+      "dom/dom/htmlparser.ftl:html-parser-error-lt-slash-gt",
+      "dom/dom/htmlparser.ftl:html-parser-error-no-named-character-match",
+      "dom/dom/htmlparser.ftl:html-parser-error-not-semicolon-terminated",
+      "dom/dom/htmlparser.ftl:html-parser-error-unescaped-ampersand",
       "toolkit/toolkit/about/certviewer.ftl:certificate-viewer-unsupported"
     ]
   }
