@@ -16,10 +16,14 @@
         "browser/browser/newtab/asrouter.ftl:cfr-doorhanger-milestone-heading2",
         "toolkit/toolkit/neterror/netError.ftl:neterror-clock-skew-error"
       ],
+      "da": [
+        "dom/dom/layout.ftl:layout-principal-writing-mode-propagation-warning"
+      ],
       "de": [
         "toolkit/toolkit/neterror/netError.ftl:neterror-clock-skew-error"
       ],
       "eo": [
+        "dom/dom/layout.ftl:layout-principal-writing-mode-propagation-warning",
         "toolkit/toolkit/about/aboutGlean.ftl:about-glean-adhoc-explanation",
         "toolkit/toolkit/about/aboutGlean.ftl:about-glean-adhoc-explanation2",
         "toolkit/toolkit/about/aboutMozilla.ftl:about-mozilla-quote-6-27"
@@ -42,6 +46,7 @@
         "toolkit/toolkit/about/aboutMozilla.ftl:about-mozilla-quote-6-27"
       ],
       "it": [
+        "dom/dom/layout.ftl:layout-principal-writing-mode-propagation-warning",
         "toolkit/toolkit/about/aboutGlean.ftl:about-glean-adhoc-explanation",
         "toolkit/toolkit/about/aboutGlean.ftl:about-glean-adhoc-explanation2"
       ],
@@ -62,6 +67,7 @@
         "toolkit/toolkit/about/aboutGlean.ftl:about-glean-adhoc-explanation2"
       ],
       "rm": [
+        "dom/dom/layout.ftl:layout-principal-writing-mode-propagation-warning",
         "toolkit/toolkit/about/aboutMozilla.ftl:about-mozilla-quote-6-27"
       ],
       "ro": [
@@ -70,6 +76,9 @@
       "sat": [
         "browser/browser/newtab/onboarding.ftl:fx100-upgrade-thank-you-body",
         "toolkit/toolkit/about/aboutMozilla.ftl:about-mozilla-quote-6-27"
+      ],
+      "sl": [
+        "dom/dom/layout.ftl:layout-principal-writing-mode-propagation-warning"
       ],
       "sq": [
         "browser/browser/protections.ftl:fingerprinter-tab-content",
@@ -82,6 +91,9 @@
       "szl": [
         "toolkit/toolkit/about/aboutMozilla.ftl:about-mozilla-quote-6-27",
         "toolkit/toolkit/neterror/netError.ftl:neterror-clock-skew-error"
+      ],
+      "tr": [
+        "dom/dom/layout.ftl:layout-principal-writing-mode-propagation-warning"
       ]
     },
     "strings": [
